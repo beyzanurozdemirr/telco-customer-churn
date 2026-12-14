@@ -3,7 +3,7 @@
 **Bir Veri Kümesi, Üç Problem: Sınıflandırma, Regresyon ve Kümeleme**
 
 Balıkesir Üniversitesi, Bilgisayar Mühendisliği Bölümü
-Öğrenci: [AD SOYAD] — [NUMARA]
+Öğrenci: Beyza Nur Özdemir — 202313709050
 
 Bu depoda, Telco Customer Churn veri kümesinden hedef değiştirilerek kurulan üç makine öğrenmesi probleminin kodları bulunuyor:
 
