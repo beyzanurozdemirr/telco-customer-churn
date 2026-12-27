@@ -1,9 +1,23 @@
-# BMM4111 Makine Öğrenmesi — Dönem Ödevi
+# Telco Customer Churn: One Dataset, Three ML Problems
 
-**Bir Veri Kümesi, Üç Problem: Sınıflandırma, Regresyon ve Kümeleme**
+**In short:** 7,043 telecom customers, studied as a classification, a regression and a clustering problem, with baselines, 5-fold cross-validation and data leakage checks.
 
-Balıkesir Üniversitesi, Bilgisayar Mühendisliği Bölümü
-Öğrenci: Beyza Nur Özdemir
+| Task | Selected model | Test result | Baseline |
+|---|---|---|---|
+| Churn classification | Logistic Regression | F1 = 0.588, accuracy = 0.796 | F1 = 0, accuracy = 0.735 |
+| Monthly charge regression | Linear Regression | RMSE = $1.05, R² = 0.9988 | RMSE = $30.09 |
+| Customer segmentation | K-Means (k = 3) | Silhouette = 0.216 (all data, no test split) | n/a |
+
+A small neural network was also tried on both supervised tasks. It did not clearly beat the simpler models, so the simpler ones were kept.
+
+The rest of this page and the notebook are in Turkish.
+
+---
+
+## Bir Veri Kümesi, Üç Problem: Sınıflandırma, Regresyon ve Kümeleme
+
+Beyza Nur Özdemir · Balıkesir Üniversitesi, Bilgisayar Mühendisliği Bölümü
+BMM4111 Makine Öğrenmesi dersi, dönem ödevi
 
 Bu depoda, Telco Customer Churn veri kümesinden hedef değiştirilerek kurulan üç makine öğrenmesi probleminin kodları bulunuyor:
 
@@ -49,8 +63,8 @@ Notebook bölümleri:
 ### Yerel bilgisayar
 
 ```bash
-git clone [GITHUB ADRESİ]
-cd [DEPO ADI]
+git clone https://github.com/beyzanurozdemirr/telco-customer-churn.git
+cd telco-customer-churn
 pip install numpy==2.4.6 pandas==2.2.3 scikit-learn==1.6.1 scipy==1.18.1 matplotlib==3.11.2 seaborn==0.13.2 jupyter
 jupyter notebook telco_customer_churn.ipynb
 ```
